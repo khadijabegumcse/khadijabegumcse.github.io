@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Khadija Begum</title>
-<meta name="description" content="Khadija Begum, PhD in AI in Healthcare, researches privacy-preserving federated learning, blockchain-based health systems and intrusion detection for medical devices.">
+<meta name="description" content="Khadija Begum, PhD in AI in Healthcare, researches privacy-preserving federated learning, blockchain-based health systems, intrusion detection for medical devices, and health equity.">
 <meta name="author" content="Khadija Begum">
 <meta property="og:title" content="Khadija Begum, AI in healthcare">
 <meta property="og:description" content="Privacy-preserving AI, federated learning and secure health data systems.">
@@ -26,7 +26,8 @@
   "knowsAbout": ["Federated learning", "Differential privacy", "Privacy-preserving AI", "Blockchain", "Intrusion detection", "AI in healthcare"],
   "sameAs": [
     "https://scholar.google.com/citations?user=4aLxbt0AAAAJ&hl=en",
-    "https://www.linkedin.com/in/khadija-b-7b8233324/"
+    "https://www.linkedin.com/in/khadija-b-7b8233324/",
+    "https://github.com/khadijabegumcse"
   ]
 }
 </script>
@@ -100,11 +101,11 @@ p{margin:0}
 
 /* Hero */
 .hero{background:var(--hb);color:var(--hink);padding-top:clamp(32px,5vw,64px);padding-bottom:clamp(24px,3.5vw,44px);border-bottom:1px solid var(--hline)}
-.hero-top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:24px 56px;align-items:end}
+.hero-top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:24px 56px;align-items:end}
 .hero h1{font-size:clamp(44px,5.6vw,68px);letter-spacing:-.02em;line-height:1.02}
 .role{color:var(--hmuted);margin-top:18px;max-width:28em}
 .lede{font-size:clamp(19px,1.7vw,22px);line-height:1.5;max-width:32em}
-.links{display:flex;flex-wrap:wrap;gap:10px;list-style:none;margin:22px 0 0;padding:0}
+.links{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:22px 0 0;padding:0}
 .links a{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border:1px solid var(--hline);border-radius:999px;color:var(--hink);text-decoration:none;font-size:16px;font-weight:500}
 .links a:hover{border-color:var(--hink)}
 .links a.primary{background:var(--hprim);color:var(--hprimink);border-color:var(--hprim)}
@@ -197,6 +198,21 @@ h3.sub{font-size:24px;margin:clamp(36px,5vw,56px) 0 12px}
 @media(max-width:900px){.pubs{grid-template-columns:1fr}}
 @media(max-width:560px){.yg{grid-template-columns:1fr}.yg>h3{font-size:26px;margin-bottom:12px}}
 
+/* Code */
+.code{border-top:1px solid var(--rule)}
+.code .sh{margin-bottom:clamp(18px,2.5vw,28px)}
+h3.sub.first{margin-top:0}
+.gnote{color:var(--muted);font-size:17px;max-width:48rem;margin:-4px 0 14px}
+.repos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 32px;list-style:none;margin:0;padding:0}
+.repos>li{border-top:1px solid var(--rule);padding:16px 0 12px;display:flex;flex-direction:column;gap:8px}
+.rn{display:inline-flex;align-items:flex-start;gap:8px;font-weight:700;font-size:17px;line-height:1.35;text-decoration:none;overflow-wrap:anywhere}
+.rn:hover{text-decoration:underline}
+.rn svg{width:16px;height:16px;flex:none;margin-top:3px}
+.repos p{font-size:17px}
+.repos .m{color:var(--muted);font-size:15px;display:flex;flex-wrap:wrap;gap:2px 14px;margin-top:auto;padding-top:2px}
+@media(max-width:1100px){.repos{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){.repos{grid-template-columns:1fr}}
+
 /* Experience on a shared time axis */
 .axis,.xp>li{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:10px 48px}
 .axis{padding-bottom:10px;align-items:end}
@@ -280,6 +296,7 @@ h3.sub{font-size:24px;margin:clamp(36px,5vw,56px) 0 12px}
       <a href="#about">About</a>
       <a href="#research">Research</a>
       <a href="#publications">Publications</a>
+      <a href="#code">Code</a>
       <a href="#experience">Experience</a>
       <a href="#education">Education</a>
       <a href="#skills">Skills</a>
@@ -305,6 +322,8 @@ h3.sub{font-size:24px;margin:clamp(36px,5vw,56px) 0 12px}
               <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3 1 9l11 6 9-4.9V17h2V9L12 3Zm-6 10.2V17c0 1.7 2.7 3 6 3s6-1.3 6-3v-3.8l-6 3.3-6-3.3Z"/></svg>Google Scholar</a></li>
             <li><a href="https://www.linkedin.com/in/khadija-b-7b8233324/">
               <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.75h4v11.5H3V9.75Zm6.5 0h3.8v1.6h.06c.53-1 1.83-2.06 3.77-2.06 4.03 0 4.77 2.65 4.77 6.1v5.86h-4v-5.2c0-1.24-.02-2.84-1.73-2.84-1.73 0-2 1.35-2 2.75v5.29h-4V9.75Z"/></svg>LinkedIn</a></li>
+            <li><a href="https://github.com/khadijabegumcse">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="m8 7-5 5 5 5M16 7l5 5-5 5M13.5 4.5l-3 15"/></svg>GitHub</a></li>
             <li><a href="#contact">
               <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3 5h18v14H3V5Zm2 2v.4l7 4.6 7-4.6V7H5Zm14 2.8-7 4.6-7-4.6V17h14V9.8Z"/></svg>Contact</a></li>
           </ul>
@@ -354,6 +373,7 @@ h3.sub{font-size:24px;margin:clamp(36px,5vw,56px) 0 12px}
       <div class="recent">
         <h3>Recent</h3>
         <ul>
+          <li><span class="yr">2026</span><span>Released <a href="#code">code for my papers</a> and six qualitative studies of health and community services policy on GitHub.</span></li>
           <li><span class="yr">2026</span><span>Privacy-preserving federated learning for lung cancer detection published in <a class="ref" href="#J1"><strong>Scientific Reports</strong></a>.</span></li>
           <li><span class="yr">2026</span><span>Certified Data Analyst, The Data Analytics Institute, Australia.</span></li>
           <li><span class="yr">2025</span><span>PhD in AI in Healthcare awarded by Inje University.</span></li>
@@ -453,7 +473,7 @@ h3.sub{font-size:24px;margin:clamp(36px,5vw,56px) 0 12px}
             <p class="pt">A Privacy-Preserving Federated Learning Approach with Multilevel Differential Privacy for Lung Cancer Detection</p>
             <p class="pa"><b>K. Begum</b>, M. M. Rashid, M. A. I. Mozumder, M.-I. Joo, H.-C. Kim</p>
             <p class="pv">Scientific Reports, 2026</p>
-            <p class="pl"><a href="https://doi.org/10.1038/s41598-026-57992-3">DOI 10.1038/s41598-026-57992-3</a><button class="copy" type="button" data-cite>Copy citation</button></p>
+            <p class="pl"><a href="https://doi.org/10.1038/s41598-026-57992-3">DOI 10.1038/s41598-026-57992-3</a><a href="https://github.com/khadijabegumcse/fl-multilevel-dp-lung-cancer">Code</a><button class="copy" type="button" data-cite>Copy citation</button></p>
           </li>
         </ol></div>
 
@@ -463,7 +483,7 @@ h3.sub{font-size:24px;margin:clamp(36px,5vw,56px) 0 12px}
             <p class="pt">A Structural Analysis of AI Implementation Challenges in Healthcare</p>
             <p class="pa">Q. Angelina, <b>K. Begum</b>, H.-C. Kim, S. Tripathy, D. Singhal, S. Singh</p>
             <p class="pv">Algorithms, vol. 18, no. 4, art. 189, 2025</p>
-            <p class="pl"><a href="https://doi.org/10.3390/a18040189">DOI 10.3390/a18040189</a><button class="copy" type="button" data-cite>Copy citation</button></p>
+            <p class="pl"><a href="https://doi.org/10.3390/a18040189">DOI 10.3390/a18040189</a><a href="https://github.com/khadijabegumcse/ism-micmac-toolkit">Code</a><button class="copy" type="button" data-cite>Copy citation</button></p>
           </li>
         </ol></div>
 
@@ -473,7 +493,7 @@ h3.sub{font-size:24px;margin:clamp(36px,5vw,56px) 0 12px}
             <p class="pt">BFLIDS: Blockchain-Driven Federated Learning for Intrusion Detection in IoMT Networks</p>
             <p class="pa"><b>K. Begum</b>, M. A. I. Mozumder, M.-I. Joo, H.-C. Kim</p>
             <p class="pv">Sensors, vol. 24, no. 14, art. 4591, 2024</p>
-            <p class="pl"><a href="https://doi.org/10.3390/s24144591">DOI 10.3390/s24144591</a><button class="copy" type="button" data-cite>Copy citation</button></p>
+            <p class="pl"><a href="https://doi.org/10.3390/s24144591">DOI 10.3390/s24144591</a><a href="https://github.com/khadijabegumcse/bflids-iomt-intrusion-detection">Code</a><button class="copy" type="button" data-cite>Copy citation</button></p>
           </li>
         </ol></div>
 
@@ -483,14 +503,14 @@ h3.sub{font-size:24px;margin:clamp(36px,5vw,56px) 0 12px}
             <p class="pt">Leveraging the Power of Blockchain for Secure Healthcare Data Management System</p>
             <p class="pa"><b>K. Begum</b>, M. M. Rashid, M. A. I. Mozumder, H.-C. Kim</p>
             <p class="pv">26th International Conference on Computer and Information Technology (ICCIT), IEEE, pp. 1–6, 2023</p>
-            <p class="pl"><a href="https://doi.org/10.1109/ICCIT60459.2023.10441220">DOI 10.1109/ICCIT60459.2023.10441220</a><button class="copy" type="button" data-cite>Copy citation</button></p>
+            <p class="pl"><a href="https://doi.org/10.1109/ICCIT60459.2023.10441220">DOI 10.1109/ICCIT60459.2023.10441220</a><a href="https://github.com/khadijabegumcse/blockchain-health-records">Code</a><button class="copy" type="button" data-cite>Copy citation</button></p>
           </li>
           <li class="pub" id="C2" data-kind="conference">
             <span class="kind">Conference paper</span>
             <p class="pt">Blockchain for Improved Security of Internet of Medical Things in Healthcare</p>
             <p class="pa"><b>K. Begum</b>, M. A. I. Mozumder, S. M. Ali, H.-C. Kim</p>
             <p class="pv">Proceedings of the Korea Information and Communications Society (KICS) General Conference, vol. 27, no. 2, pp. 515–517, 2023</p>
-            <p class="pl"><a href="https://www.dbpia.co.kr/Journal/articleDetail?nodeId=NODE11567646">View on DBpia</a><button class="copy" type="button" data-cite>Copy citation</button></p>
+            <p class="pl"><a href="https://www.dbpia.co.kr/Journal/articleDetail?nodeId=NODE11567646">View on DBpia</a><a href="https://github.com/khadijabegumcse/blockchain-health-records">Code</a><button class="copy" type="button" data-cite>Copy citation</button></p>
           </li>
           <li class="pub" id="B1" data-kind="chapter" data-doi="10.1201/9781003256069-16">
             <span class="kind">Book chapter</span>
@@ -507,10 +527,98 @@ h3.sub{font-size:24px;margin:clamp(36px,5vw,56px) 0 12px}
             <p class="pt">Long Short-Term Memory (LSTM)-Based Dog Activity Detection Using Accelerometer and Gyroscope</p>
             <p class="pa">A. Hussain, <b>K. Begum</b>, T. P. T. Armand, M. A. I. Mozumder, S. Ali, H.-C. Kim, M.-I. Joo</p>
             <p class="pv">Applied Sciences, vol. 12, no. 19, art. 9427, 2022</p>
-            <p class="pl"><a href="https://doi.org/10.3390/app12199427">DOI 10.3390/app12199427</a><button class="copy" type="button" data-cite>Copy citation</button></p>
+            <p class="pl"><a href="https://doi.org/10.3390/app12199427">DOI 10.3390/app12199427</a><a href="https://github.com/khadijabegumcse/wearable-activity-lstm">Related code</a><button class="copy" type="button" data-cite>Copy citation</button></p>
           </li>
         </ol></div>
       </div>
+    </div>
+  </section>
+
+  <!-- CODE -->
+  <section class="band code" id="code">
+    <div class="in">
+      <header class="sh">
+        <h2>Code</h2>
+        <p>Code for my papers, research software, and qualitative studies of health and community services policy, all open on <a href="https://github.com/khadijabegumcse">GitHub</a>. Each repository includes tests and instructions to reproduce its results.</p>
+      </header>
+
+      <h3 class="sub first">Code for my papers</h3>
+      <ul class="repos">
+          <li>
+            <a class="rn" href="https://github.com/khadijabegumcse/fl-multilevel-dp-lung-cancer"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="m8 7-5 5 5 5M16 7l5 5-5 5M13.5 4.5l-3 15"/></svg>fl-multilevel-dp-lung-cancer</a>
+            <p>Federated learning for lung cancer detection, with differential privacy inside each hospital and again at the server.</p>
+            <p class="m"><span>Python · PyTorch · Opacus</span><a class="ref" href="#J1">Scientific Reports, 2026</a></p>
+          </li>
+          <li>
+            <a class="rn" href="https://github.com/khadijabegumcse/bflids-iomt-intrusion-detection"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="m8 7-5 5 5 5M16 7l5 5-5 5M13.5 4.5l-3 15"/></svg>bflids-iomt-intrusion-detection</a>
+            <p>Federated intrusion detection for medical IoT networks, with every model update recorded and verified on an Ethereum ledger.</p>
+            <p class="m"><span>Python · Solidity</span><a class="ref" href="#J3">Sensors, 2024</a></p>
+          </li>
+          <li>
+            <a class="rn" href="https://github.com/khadijabegumcse/blockchain-health-records"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="m8 7-5 5 5 5M16 7l5 5-5 5M13.5 4.5l-3 15"/></svg>blockchain-health-records</a>
+            <p>Smart contracts for patient-controlled health records and the security of connected medical devices.</p>
+            <p class="m"><span>Solidity · Hardhat</span><a class="ref" href="#C1">ICCIT, 2023</a><a class="ref" href="#C2">KICS, 2023</a></p>
+          </li>
+          <li>
+            <a class="rn" href="https://github.com/khadijabegumcse/ism-micmac-toolkit"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="m8 7-5 5 5 5M16 7l5 5-5 5M13.5 4.5l-3 15"/></svg>ism-micmac-toolkit</a>
+            <p>Interpretive Structural Modelling and MICMAC analysis, the method used to rank AI implementation challenges in healthcare.</p>
+            <p class="m"><span>Python</span><a class="ref" href="#J2">Algorithms, 2025</a></p>
+          </li>
+          <li>
+            <a class="rn" href="https://github.com/khadijabegumcse/wearable-activity-lstm"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="m8 7-5 5 5 5M16 7l5 5-5 5M13.5 4.5l-3 15"/></svg>wearable-activity-lstm</a>
+            <p>Activity recognition from accelerometer and gyroscope signals with LSTMs, evaluated on subjects the model has never seen.</p>
+            <p class="m"><span>Python · PyTorch</span><a class="ref" href="#J4">Related to Applied Sciences, 2022</a></p>
+          </li>
+      </ul>
+
+      <h3 class="sub">Research software</h3>
+      <ul class="repos">
+          <li>
+            <a class="rn" href="https://github.com/khadijabegumcse/membership-inference-privacy-lab"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="m8 7-5 5 5 5M16 7l5 5-5 5M13.5 4.5l-3 15"/></svg>membership-inference-privacy-lab</a>
+            <p>Four membership inference attacks against medical models, measuring how much differential privacy actually protects patients.</p>
+            <p class="m"><span>Python</span></p>
+          </li>
+          <li>
+            <a class="rn" href="https://github.com/khadijabegumcse/federated-medmnist-benchmark"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="m8 7-5 5 5 5M16 7l5 5-5 5M13.5 4.5l-3 15"/></svg>federated-medmnist-benchmark</a>
+            <p>FedAvg, FedProx, SCAFFOLD and DP-FedAvg compared on MedMNIST as hospitals’ data become more unequal.</p>
+            <p class="m"><span>Python</span></p>
+          </li>
+      </ul>
+
+      <h3 class="sub">Qualitative research: health equity and community services</h3>
+      <p class="gnote">Document analyses of health and community services policy in the United States and Australia, with every quotation checked against the official source, each paired with a protocol for the qualitative study it leads to.</p>
+      <ul class="repos">
+          <li>
+            <a class="rn" href="https://github.com/khadijabegumcse/youth-mental-health-advisory-analysis"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="m8 7-5 5 5 5M16 7l5 5-5 5M13.5 4.5l-3 15"/></svg>youth-mental-health-advisory-analysis</a>
+            <p>Who does the U.S. Surgeon General’s youth mental health advisory ask to act? In 49 of its 68 recommendations, young people are on the receiving end of adults’ action.</p>
+            <p class="m"><span>R · content analysis · focus group protocol</span></p>
+          </li>
+          <li>
+            <a class="rn" href="https://github.com/khadijabegumcse/health-equity-sdoh-objectives-analysis"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="m8 7-5 5 5 5M16 7l5 5-5 5M13.5 4.5l-3 15"/></svg>health-equity-sdoh-objectives-analysis</a>
+            <p>What do 110 U.S. “social determinants of health” objectives measure? 44% measure health care and 15% structural conditions such as income and education.</p>
+            <p class="m"><span>R · WHO CSDH framework · interview protocol</span></p>
+          </li>
+          <li>
+            <a class="rn" href="https://github.com/khadijabegumcse/clas-standards-language-access-analysis"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="m8 7-5 5 5 5M16 7l5 5-5 5M13.5 4.5l-3 15"/></svg>clas-standards-language-access-analysis</a>
+            <p>How the 2025 revision rewrote U.S. language access standards for health care: 13 of 16 statements changed, and every mention of equity was removed.</p>
+            <p class="m"><span>R · document analysis · interview protocol</span></p>
+          </li>
+          <li>
+            <a class="rn" href="https://github.com/khadijabegumcse/community-services-standards-analysis"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="m8 7-5 5 5 5M16 7l5 5-5 5M13.5 4.5l-3 15"/></svg>community-services-standards-analysis</a>
+            <p>How did Victoria’s 2024 Social Services Standards change what community services are held to? Safety and complaints gain ground; wellbeing, access and participation recede.</p>
+            <p class="m"><span>R · comparative document analysis · interview protocol</span></p>
+          </li>
+          <li>
+            <a class="rn" href="https://github.com/khadijabegumcse/mental-health-royal-commission-analysis"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="m8 7-5 5 5 5M16 7l5 5-5 5M13.5 4.5l-3 15"/></svg>mental-health-royal-commission-analysis</a>
+            <p>Five years after Victoria’s mental health Royal Commission, 10 of the 12 recommendations reported as delivered are system enablers; none of the 16 for community services is yet reported as delivered.</p>
+            <p class="m"><span>R · content analysis · interview protocol</span></p>
+          </li>
+          <li>
+            <a class="rn" href="https://github.com/khadijabegumcse/family-violence-national-plan-analysis"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="m8 7-5 5 5 5M16 7l5 5-5 5M13.5 4.5l-3 15"/></svg>family-violence-national-plan-analysis</a>
+            <p>Who does Australia’s National Plan to End Violence against Women and Children ask to change? Victim-survivors’ voices are elevated in 1 of its 20 focus areas.</p>
+            <p class="m"><span>R · content analysis · practitioner interview protocol</span></p>
+          </li>
+      </ul>
     </div>
   </section>
 
@@ -665,7 +773,8 @@ h3.sub{font-size:24px;margin:clamp(36px,5vw,56px) 0 12px}
       <div><span class="lbl">Location</span>Melbourne, Victoria, Australia</div>
       <div><span class="lbl">Profiles</span>
         <a href="https://scholar.google.com/citations?user=4aLxbt0AAAAJ&amp;hl=en">Google Scholar</a>,
-        <a href="https://www.linkedin.com/in/khadija-b-7b8233324/">LinkedIn</a></div>
+        <a href="https://www.linkedin.com/in/khadija-b-7b8233324/">LinkedIn</a>,
+        <a href="https://github.com/khadijabegumcse">GitHub</a></div>
     </div>
     <div class="foot"><span>© 2026 Khadija Begum</span><span>Last updated November 2026</span></div>
   </div>
