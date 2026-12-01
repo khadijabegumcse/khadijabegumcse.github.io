@@ -198,16 +198,14 @@ h3.sub{font-size:24px;margin:clamp(36px,5vw,56px) 0 12px}
 @media(max-width:900px){.pubs{grid-template-columns:1fr}}
 @media(max-width:560px){.yg{grid-template-columns:1fr}.yg>h3{font-size:26px;margin-bottom:12px}}
 
-/* Code */
-.code{border-top:1px solid var(--rule)}
-.code .sh{margin-bottom:clamp(18px,2.5vw,28px)}
+/* Projects */
+.projects{border-top:1px solid var(--rule)}
+.projects .sh{margin-bottom:clamp(18px,2.5vw,28px)}
 h3.sub.first{margin-top:0}
 .gnote{color:var(--muted);font-size:17px;max-width:48rem;margin:-4px 0 14px}
 .repos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 32px;list-style:none;margin:0;padding:0}
 .repos>li{border-top:1px solid var(--rule);padding:16px 0 12px;display:flex;flex-direction:column;gap:8px}
-.rn{display:inline-flex;align-items:flex-start;gap:8px;font-weight:700;font-size:17px;line-height:1.35;text-decoration:none;overflow-wrap:anywhere}
-.rn:hover{text-decoration:underline}
-.rn svg{width:16px;height:16px;flex:none;margin-top:3px}
+.repos h4{font-size:19px;line-height:1.25;margin:2px 0 0}
 .repos p{font-size:17px}
 .repos .m{color:var(--muted);font-size:15px;display:flex;flex-wrap:wrap;gap:2px 14px;margin-top:auto;padding-top:2px}
 @media(max-width:1100px){.repos{grid-template-columns:repeat(2,minmax(0,1fr))}}
@@ -296,7 +294,7 @@ h3.sub.first{margin-top:0}
       <a href="#about">About</a>
       <a href="#research">Research</a>
       <a href="#publications">Publications</a>
-      <a href="#code">Code</a>
+      <a href="#projects">Projects</a>
       <a href="#experience">Experience</a>
       <a href="#education">Education</a>
       <a href="#skills">Skills</a>
@@ -373,7 +371,7 @@ h3.sub.first{margin-top:0}
       <div class="recent">
         <h3>Recent</h3>
         <ul>
-          <li><span class="yr">2026</span><span>Released <a href="#code">code for my papers</a> and six qualitative studies of health and community services policy on GitHub.</span></li>
+          <li><span class="yr">2026</span><span>Six <a href="#projects">qualitative studies</a> of health and community services policy, each with a study protocol.</span></li>
           <li><span class="yr">2026</span><span>Privacy-preserving federated learning for lung cancer detection published in <a class="ref" href="#J1"><strong>Scientific Reports</strong></a>.</span></li>
           <li><span class="yr">2026</span><span>Certified Data Analyst, The Data Analytics Institute, Australia.</span></li>
           <li><span class="yr">2025</span><span>PhD in AI in Healthcare awarded by Inje University.</span></li>
@@ -473,7 +471,7 @@ h3.sub.first{margin-top:0}
             <p class="pt">A Privacy-Preserving Federated Learning Approach with Multilevel Differential Privacy for Lung Cancer Detection</p>
             <p class="pa"><b>K. Begum</b>, M. M. Rashid, M. A. I. Mozumder, M.-I. Joo, H.-C. Kim</p>
             <p class="pv">Scientific Reports, 2026</p>
-            <p class="pl"><a href="https://doi.org/10.1038/s41598-026-57992-3">DOI 10.1038/s41598-026-57992-3</a><a href="https://github.com/khadijabegumcse/fl-multilevel-dp-lung-cancer">Code</a><button class="copy" type="button" data-cite>Copy citation</button></p>
+            <p class="pl"><a href="https://doi.org/10.1038/s41598-026-57992-3">DOI 10.1038/s41598-026-57992-3</a><button class="copy" type="button" data-cite>Copy citation</button></p>
           </li>
         </ol></div>
 
@@ -483,7 +481,7 @@ h3.sub.first{margin-top:0}
             <p class="pt">A Structural Analysis of AI Implementation Challenges in Healthcare</p>
             <p class="pa">Q. Angelina, <b>K. Begum</b>, H.-C. Kim, S. Tripathy, D. Singhal, S. Singh</p>
             <p class="pv">Algorithms, vol. 18, no. 4, art. 189, 2025</p>
-            <p class="pl"><a href="https://doi.org/10.3390/a18040189">DOI 10.3390/a18040189</a><a href="https://github.com/khadijabegumcse/ism-micmac-toolkit">Code</a><button class="copy" type="button" data-cite>Copy citation</button></p>
+            <p class="pl"><a href="https://doi.org/10.3390/a18040189">DOI 10.3390/a18040189</a><button class="copy" type="button" data-cite>Copy citation</button></p>
           </li>
         </ol></div>
 
@@ -493,7 +491,7 @@ h3.sub.first{margin-top:0}
             <p class="pt">BFLIDS: Blockchain-Driven Federated Learning for Intrusion Detection in IoMT Networks</p>
             <p class="pa"><b>K. Begum</b>, M. A. I. Mozumder, M.-I. Joo, H.-C. Kim</p>
             <p class="pv">Sensors, vol. 24, no. 14, art. 4591, 2024</p>
-            <p class="pl"><a href="https://doi.org/10.3390/s24144591">DOI 10.3390/s24144591</a><a href="https://github.com/khadijabegumcse/bflids-iomt-intrusion-detection">Code</a><button class="copy" type="button" data-cite>Copy citation</button></p>
+            <p class="pl"><a href="https://doi.org/10.3390/s24144591">DOI 10.3390/s24144591</a><button class="copy" type="button" data-cite>Copy citation</button></p>
           </li>
         </ol></div>
 
@@ -503,14 +501,14 @@ h3.sub.first{margin-top:0}
             <p class="pt">Leveraging the Power of Blockchain for Secure Healthcare Data Management System</p>
             <p class="pa"><b>K. Begum</b>, M. M. Rashid, M. A. I. Mozumder, H.-C. Kim</p>
             <p class="pv">26th International Conference on Computer and Information Technology (ICCIT), IEEE, pp. 1–6, 2023</p>
-            <p class="pl"><a href="https://doi.org/10.1109/ICCIT60459.2023.10441220">DOI 10.1109/ICCIT60459.2023.10441220</a><a href="https://github.com/khadijabegumcse/blockchain-health-records">Code</a><button class="copy" type="button" data-cite>Copy citation</button></p>
+            <p class="pl"><a href="https://doi.org/10.1109/ICCIT60459.2023.10441220">DOI 10.1109/ICCIT60459.2023.10441220</a><button class="copy" type="button" data-cite>Copy citation</button></p>
           </li>
           <li class="pub" id="C2" data-kind="conference">
             <span class="kind">Conference paper</span>
             <p class="pt">Blockchain for Improved Security of Internet of Medical Things in Healthcare</p>
             <p class="pa"><b>K. Begum</b>, M. A. I. Mozumder, S. M. Ali, H.-C. Kim</p>
             <p class="pv">Proceedings of the Korea Information and Communications Society (KICS) General Conference, vol. 27, no. 2, pp. 515–517, 2023</p>
-            <p class="pl"><a href="https://www.dbpia.co.kr/Journal/articleDetail?nodeId=NODE11567646">View on DBpia</a><a href="https://github.com/khadijabegumcse/blockchain-health-records">Code</a><button class="copy" type="button" data-cite>Copy citation</button></p>
+            <p class="pl"><a href="https://www.dbpia.co.kr/Journal/articleDetail?nodeId=NODE11567646">View on DBpia</a><button class="copy" type="button" data-cite>Copy citation</button></p>
           </li>
           <li class="pub" id="B1" data-kind="chapter" data-doi="10.1201/9781003256069-16">
             <span class="kind">Book chapter</span>
@@ -527,95 +525,91 @@ h3.sub.first{margin-top:0}
             <p class="pt">Long Short-Term Memory (LSTM)-Based Dog Activity Detection Using Accelerometer and Gyroscope</p>
             <p class="pa">A. Hussain, <b>K. Begum</b>, T. P. T. Armand, M. A. I. Mozumder, S. Ali, H.-C. Kim, M.-I. Joo</p>
             <p class="pv">Applied Sciences, vol. 12, no. 19, art. 9427, 2022</p>
-            <p class="pl"><a href="https://doi.org/10.3390/app12199427">DOI 10.3390/app12199427</a><a href="https://github.com/khadijabegumcse/wearable-activity-lstm">Related code</a><button class="copy" type="button" data-cite>Copy citation</button></p>
+            <p class="pl"><a href="https://doi.org/10.3390/app12199427">DOI 10.3390/app12199427</a><button class="copy" type="button" data-cite>Copy citation</button></p>
           </li>
         </ol></div>
       </div>
     </div>
   </section>
 
-  <!-- CODE -->
-  <section class="band code" id="code">
+  <!-- PROJECTS -->
+  <section class="band projects" id="projects">
     <div class="in">
       <header class="sh">
-        <h2>Code</h2>
-        <p>Code for my papers, research software, and qualitative studies of health and community services policy, all open on <a href="https://github.com/khadijabegumcse">GitHub</a>. Each repository includes tests and instructions to reproduce its results.</p>
+        <h2>Projects</h2>
+        <p>Selected projects in privacy-preserving AI and security for health data, and in qualitative research on health and community services policy.</p>
       </header>
 
-      <h3 class="sub first">Code for my papers</h3>
+      <h3 class="sub first">AI, privacy and security in healthcare</h3>
       <ul class="repos">
           <li>
-            <a class="rn" href="https://github.com/khadijabegumcse/fl-multilevel-dp-lung-cancer"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="m8 7-5 5 5 5M16 7l5 5-5 5M13.5 4.5l-3 15"/></svg>fl-multilevel-dp-lung-cancer</a>
-            <p>Federated learning for lung cancer detection, with differential privacy inside each hospital and again at the server.</p>
+            <h4>Federated learning with multilevel privacy for lung cancer detection</h4>
+            <p>Hospitals train a shared lung cancer detection model without exchanging patient images, with differential privacy applied inside each hospital and again at the server.</p>
             <p class="m"><span>Python · PyTorch · Opacus</span><a class="ref" href="#J1">Scientific Reports, 2026</a></p>
           </li>
           <li>
-            <a class="rn" href="https://github.com/khadijabegumcse/bflids-iomt-intrusion-detection"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="m8 7-5 5 5 5M16 7l5 5-5 5M13.5 4.5l-3 15"/></svg>bflids-iomt-intrusion-detection</a>
-            <p>Federated intrusion detection for medical IoT networks, with every model update recorded and verified on an Ethereum ledger.</p>
+            <h4>Blockchain-driven intrusion detection for medical IoT</h4>
+            <p>Federated learning that detects attacks on Internet of Medical Things networks, with every model update recorded and verified on a blockchain ledger.</p>
             <p class="m"><span>Python · Solidity</span><a class="ref" href="#J3">Sensors, 2024</a></p>
           </li>
           <li>
-            <a class="rn" href="https://github.com/khadijabegumcse/blockchain-health-records"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="m8 7-5 5 5 5M16 7l5 5-5 5M13.5 4.5l-3 15"/></svg>blockchain-health-records</a>
-            <p>Smart contracts for patient-controlled health records and the security of connected medical devices.</p>
-            <p class="m"><span>Solidity · Hardhat</span><a class="ref" href="#C1">ICCIT, 2023</a><a class="ref" href="#C2">KICS, 2023</a></p>
+            <h4>Patient-controlled health records on blockchain</h4>
+            <p>Smart contracts that let patients control who can see their health records, and that register and secure connected medical devices.</p>
+            <p class="m"><span>Solidity</span><a class="ref" href="#C1">ICCIT, 2023</a><a class="ref" href="#C2">KICS, 2023</a></p>
           </li>
           <li>
-            <a class="rn" href="https://github.com/khadijabegumcse/ism-micmac-toolkit"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="m8 7-5 5 5 5M16 7l5 5-5 5M13.5 4.5l-3 15"/></svg>ism-micmac-toolkit</a>
-            <p>Interpretive Structural Modelling and MICMAC analysis, the method used to rank AI implementation challenges in healthcare.</p>
-            <p class="m"><span>Python</span><a class="ref" href="#J2">Algorithms, 2025</a></p>
+            <h4>Mapping the barriers to AI in healthcare</h4>
+            <p>Interpretive Structural Modelling and MICMAC analysis to show which challenges of implementing AI in healthcare drive the others.</p>
+            <p class="m"><span>Python · ISM–MICMAC</span><a class="ref" href="#J2">Algorithms, 2025</a></p>
           </li>
           <li>
-            <a class="rn" href="https://github.com/khadijabegumcse/wearable-activity-lstm"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="m8 7-5 5 5 5M16 7l5 5-5 5M13.5 4.5l-3 15"/></svg>wearable-activity-lstm</a>
-            <p>Activity recognition from accelerometer and gyroscope signals with LSTMs, evaluated on subjects the model has never seen.</p>
+            <h4>Activity recognition from wearable sensors</h4>
+            <p>LSTM models that recognise activity from accelerometer and gyroscope signals, tested on people the model has never seen.</p>
             <p class="m"><span>Python · PyTorch</span><a class="ref" href="#J4">Related to Applied Sciences, 2022</a></p>
           </li>
-      </ul>
-
-      <h3 class="sub">Research software</h3>
-      <ul class="repos">
           <li>
-            <a class="rn" href="https://github.com/khadijabegumcse/membership-inference-privacy-lab"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="m8 7-5 5 5 5M16 7l5 5-5 5M13.5 4.5l-3 15"/></svg>membership-inference-privacy-lab</a>
-            <p>Four membership inference attacks against medical models, measuring how much differential privacy actually protects patients.</p>
-            <p class="m"><span>Python</span></p>
+            <h4>How much does differential privacy protect patients?</h4>
+            <p>Four membership inference attacks test whether medical models reveal who was in their training data, with and without differential privacy.</p>
+            <p class="m"><span>Python · privacy attacks</span></p>
           </li>
           <li>
-            <a class="rn" href="https://github.com/khadijabegumcse/federated-medmnist-benchmark"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="m8 7-5 5 5 5M16 7l5 5-5 5M13.5 4.5l-3 15"/></svg>federated-medmnist-benchmark</a>
-            <p>FedAvg, FedProx, SCAFFOLD and DP-FedAvg compared on MedMNIST as hospitals’ data become more unequal.</p>
-            <p class="m"><span>Python</span></p>
+            <h4>Federated learning when hospitals’ data differ</h4>
+            <p>FedAvg, FedProx, SCAFFOLD and DP-FedAvg compared on medical images as the data held by each hospital become more unequal.</p>
+            <p class="m"><span>Python · MedMNIST benchmark</span></p>
           </li>
       </ul>
 
       <h3 class="sub">Qualitative research: health equity and community services</h3>
-      <p class="gnote">Document analyses of health and community services policy in the United States and Australia, with every quotation checked against the official source, each paired with a protocol for the qualitative study it leads to.</p>
+      <p class="gnote">Analyses of health and community services policy in the United States and Australia, each paired with a protocol for the interview or focus group study it leads to.</p>
       <ul class="repos">
           <li>
-            <a class="rn" href="https://github.com/khadijabegumcse/youth-mental-health-advisory-analysis"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="m8 7-5 5 5 5M16 7l5 5-5 5M13.5 4.5l-3 15"/></svg>youth-mental-health-advisory-analysis</a>
-            <p>Who does the U.S. Surgeon General’s youth mental health advisory ask to act? In 49 of its 68 recommendations, young people are on the receiving end of adults’ action.</p>
+            <h4>Who is asked to act for youth mental health?</h4>
+            <p>A content analysis of the U.S. Surgeon General’s youth mental health advisory: in 49 of its 68 recommendations, young people are on the receiving end of adults’ action.</p>
             <p class="m"><span>R · content analysis · focus group protocol</span></p>
           </li>
           <li>
-            <a class="rn" href="https://github.com/khadijabegumcse/health-equity-sdoh-objectives-analysis"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="m8 7-5 5 5 5M16 7l5 5-5 5M13.5 4.5l-3 15"/></svg>health-equity-sdoh-objectives-analysis</a>
-            <p>What do 110 U.S. “social determinants of health” objectives measure? 44% measure health care and 15% structural conditions such as income and education.</p>
+            <h4>What do “social determinants of health” objectives measure?</h4>
+            <p>Of 110 U.S. objectives listed as related to the social determinants of health, 44% measure health care and only 15% structural conditions such as income and education.</p>
             <p class="m"><span>R · WHO CSDH framework · interview protocol</span></p>
           </li>
           <li>
-            <a class="rn" href="https://github.com/khadijabegumcse/clas-standards-language-access-analysis"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="m8 7-5 5 5 5M16 7l5 5-5 5M13.5 4.5l-3 15"/></svg>clas-standards-language-access-analysis</a>
-            <p>How the 2025 revision rewrote U.S. language access standards for health care: 13 of 16 statements changed, and every mention of equity was removed.</p>
+            <h4>Language access for migrant and refugee patients</h4>
+            <p>How the 2025 revision rewrote U.S. language access standards in health care: 13 of 16 statements changed, and every mention of equity was removed.</p>
             <p class="m"><span>R · document analysis · interview protocol</span></p>
           </li>
           <li>
-            <a class="rn" href="https://github.com/khadijabegumcse/community-services-standards-analysis"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="m8 7-5 5 5 5M16 7l5 5-5 5M13.5 4.5l-3 15"/></svg>community-services-standards-analysis</a>
-            <p>How did Victoria’s 2024 Social Services Standards change what community services are held to? Safety and complaints gain ground; wellbeing, access and participation recede.</p>
+            <h4>From rights to safety in Victoria’s community services</h4>
+            <p>Comparing Victoria’s Human Services Standards with the Social Services Standards that replaced them in 2024: safety and complaints gain ground, while wellbeing, access and participation recede.</p>
             <p class="m"><span>R · comparative document analysis · interview protocol</span></p>
           </li>
           <li>
-            <a class="rn" href="https://github.com/khadijabegumcse/mental-health-royal-commission-analysis"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="m8 7-5 5 5 5M16 7l5 5-5 5M13.5 4.5l-3 15"/></svg>mental-health-royal-commission-analysis</a>
-            <p>Five years after Victoria’s mental health Royal Commission, 10 of the 12 recommendations reported as delivered are system enablers; none of the 16 for community services is yet reported as delivered.</p>
+            <h4>Five years on from Victoria’s mental health Royal Commission</h4>
+            <p>Of the 12 recommendations reported as delivered, 10 are system enablers such as law and governance; none of the 16 for community services is yet reported as delivered.</p>
             <p class="m"><span>R · content analysis · interview protocol</span></p>
           </li>
           <li>
-            <a class="rn" href="https://github.com/khadijabegumcse/family-violence-national-plan-analysis"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="m8 7-5 5 5 5M16 7l5 5-5 5M13.5 4.5l-3 15"/></svg>family-violence-national-plan-analysis</a>
-            <p>Who does Australia’s National Plan to End Violence against Women and Children ask to change? Victim-survivors’ voices are elevated in 1 of its 20 focus areas.</p>
+            <h4>Victim-survivors in Australia’s plan to end violence</h4>
+            <p>Who the National Plan to End Violence against Women and Children asks to change: victim-survivors’ voices are elevated in just one of its 20 focus areas.</p>
             <p class="m"><span>R · content analysis · practitioner interview protocol</span></p>
           </li>
       </ul>
